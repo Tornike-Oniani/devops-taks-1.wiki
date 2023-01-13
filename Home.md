@@ -1,5 +1,6 @@
 ## Type:GET fetch all customers
 `http://localhost:5000/api/v1/customers/`
+
 API endpoint to get all customers from the database.
 
 > This request will always be successful and return an array of customers with Status code of 200.
@@ -10,6 +11,7 @@ API endpoint to get all customers from the database.
 
 ## Type:GET fetch customer
 `http://localhost:5000/api/v1/customers/:id`
+
 API endpoint to fetch a single customer with Id field.
 
 > A succesfull API request will return a single customer object with status code of 200.
@@ -19,6 +21,7 @@ API endpoint to fetch a single customer with Id field.
 ***
 ## Type:POST create customer
 `http://localhost:5000/api/v1/customers/`
+
 API endpoint to create a customer.
 
 > A Successful API request will return status code of 201.
@@ -31,9 +34,14 @@ API endpoint to create a customer.
     last_name: string
 }`
 
+***
+
 ## Type:PATCH update customer
 `http://localhost:5000/api/v1/customers/:id`
+
 API endpoint to update a customer with an Id field.
+
+> A Successful API request will return status code of 200 with the body of updated customer.
 
 **Sample body:**
 `{
@@ -42,6 +50,9 @@ API endpoint to update a customer with an Id field.
     "firstName": "Johnn"
 }`
 
+***
+
 ## Type:DELETE delete customer
 `http://localhost:5000/api/v1/customers/:id`
+
 API endpoint to delete customer with an Id field.
